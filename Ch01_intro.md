@@ -58,13 +58,22 @@
 1. **count** specifies the ***buf** buffer size so **read()** does not write past ***buf**. 
 
 ### char strerror(int errnum);
-  strerror(errno)
+1. Exaple:
+    
+    ```
+    strerror(errno)
+    ```
+    
 1. return value is zero if successful, -1 otherwise. The **errno** should be consulted for specific reason (errno always contains posted errors). 
 
 ### system();
-  system("netstat --unix -p");
-  system("lsof -i tcp");
-
+1. Example:
+    
+    ```
+    system("netstat --unix -p");
+    system("lsof -i tcp");
+    ```
+    
 ### int shutdown(int s, int how);
 1. **s** is the **socket descriptor** to be partially shutdown. 
 1. **how**  is an **enum** value which indicates how this socket to be shutdown. 
@@ -86,36 +95,37 @@
 1. The **shutdown()** function does not release the socket's **File Descriptor** so **close()** function must be called to release it. 
 
 ### int fd_dup dup(int fd);
+1. Example:
     
-  ```
-  Ex:
-  int *s; /* Existing socket */
-  int *d; /* Duplicated socket */
-  d = dup(s); /* duplicate this socket */
-  close(s); /* nothing happens yet; order d.n. matter even if it was d instead of s still nothing happens */
-  close(d); /* last close, so shutdown socket */
-  ```
-    
+    ```
+    int *s; /* Existing socket */
+    int *d; /* Duplicated socket */
+    d = dup(s); /* duplicate this socket */
+    close(s); /* nothing happens yet; order d.n. matter even if it was d instead of s still nothing happens */
+    close(d); /* last close, so shutdown socket */
+    ```
+      
 1. If a **socket's file descriptor** is duplicated using **dup(2)** or a **dup2(2)**, only the last outstanding **close(2)** call  closes down the socket. 
 2. This happens because the other **duplicated file descriptors** are still considered to be in use.  
 3. closing the last surviving **file descriptor** for that socket would close the socket. 
-4. The problem above (aslo applied to forked processes) can be solved using **shutdown()**: 
-    
-  ```
-int s; /* Existing socket */
-int d; /* Duplicated socket */
-d = dup(s); /* duplicate this socket */
-shutdown(s,SHUT_RDWR); /* immediate shutdown */
-  ```
-  
-Compile:
-    
-  ```
-  gcc -c -D_GNU_SOURCE -Wall 01LST02.c 
-  gcc 01LST02.o -o 01LST02.run 
-  see /usr/include and /usr/include/sys
-  ```
-  
+4. The problem above (aslo applied to forked processes) can be solved using **shutdown()**:
+    1. Code:
+        
+        ```
+        int s; /* Existing socket */
+        int d; /* Duplicated socket */
+        d = dup(s); /* duplicate this socket */
+        shutdown(s,SHUT_RDWR); /* immediate shutdown */
+        ```
+        
+    1. Compile:
+        
+        ```
+        gcc -c -D_GNU_SOURCE -Wall 01LST02.c 
+        gcc 01LST02.o -o 01LST02.run 
+        see /usr/include and /usr/include/sys
+        ```
+        
 ### 01LST01.c:
     
   ```
