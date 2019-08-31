@@ -123,20 +123,24 @@ This chapter dives into:
     
   * The 3 most common Socket Arguments:
     
-    |  The 3 most common Socket Arguments ||||
-    | Domain       | Socket Type     | Protocol             | Description               |
-    | ------------ | --------------- | -------------------- | ------------------------- |
-    | **PF_LOCAL** | **SOCK_STREAM** | 0                    | Local Stream Socket       |
-    | **PF_LOCAL** | **SOCK_DGRAM**  | 0                    | Local Datagram Socket     |
-    | **PF_INET**  | **SOCK_STREAM** | 0 (**IPPROTO_TCP**)  | **TCP/IP** Stream Socket  |
-    | **PF_INET**  | **SOCK_DGRAM**  | 0 (**IPPROTO_UDP**)  | **UDP** Datagram Socket   |
+    | The 3 most common Socket Arguments  |                 |                      |                           |
+    | ----------------------------------- | --------------- | -------------------- | ------------------------- |
+    | Domain (1)                          | Socket Type (2) | Protocol (3)         | Description               |
+    | **PF_LOCAL**                        | **SOCK_STREAM** | 0                    | Local Stream Socket       |
+    | **PF_LOCAL**                        | **SOCK_DGRAM**  | 0                    | Local Datagram Socket     |
+    | **PF_INET**                         | **SOCK_STREAM** | 0 (**IPPROTO_TCP**)  | **TCP/IP** Stream Socket  |
+    | **PF_INET**                         | **SOCK_DGRAM**  | 0 (**IPPROTO_UDP**)  | **UDP** Datagram Socket   |
     
-^  Local and Internet Socket Protocols Summary  ^^^
-^ Domain ^ Socket Type ^ Description ^
-|PF_LOCAL|SOCK_STREAM|Provides a stream-oriented socket within the local host. This is a connection-oriented service—reliable and sequenced. Note that PF_UNIX is equivalent to PF_LOCAL.|
-|PF_LOCAL|SOCK_DGRAM|Provides datagram services within the local host. Note that this service is connectionless, but reliable, with the possible exception that packets might be lost if kernel buffers should become exhausted.|
-|PF_INET|SOCK_STREAM|Stream I/O services for Internet connected sockets. Implies the TCP/IP protocol—reliable and sequenced.|
-|PF_INET|SOCK_DGRAM|Datagram I/O services for Internet connectionless sockets. This combination implies UDP (User Datagram Protocol). This service is unreliable.|
-|PF_INET6|SOCK_STREAM|Stream I/O services for Internet IPv6 connected sockets. Implies the TCP/IP protocol, reliable, and sequenced.|
-|PF_INET6|SOCK_SEQPACKET|Stream I/O services for Internet IPv6 connected sockets. Implies the use of the TCP/IP protocol. This service is reliable, message boundaries are preserved, and sequence of data is preserved.|
-|PF_INET6|SOCK_DGRAM|Datagram I/O services for Internet IPv6 connectionless sockets. This combination implies UDP (User Datagram Protocol). This service is unreliable.|
+
+    
+    | Local and Internet Socket Protocols Summary |              |             |
+    | ------------------------------------------- | ------------ | ----------- |
+    | Domain                                      | Socket Type  | Description |
+    | PF_LOCAL                                    |SOCK_STREAM   |Provides a stream-oriented socket within the local host. This is a connection-oriented service—reliable and sequenced. Note that PF_UNIX is equivalent to PF_LOCAL.|
+    | PF_LOCAL                                    |SOCK_DGRAM    |Provides datagram services within the local host. Note that this service is connectionless, but reliable, with the possible exception that packets might be lost if kernel buffers should become exhausted.|
+    | PF_INET                                     |SOCK_STREAM   |Stream I/O services for Internet connected sockets. Implies the TCP/IP protocol—reliable and sequenced.|
+    | PF_INET                                     |SOCK_DGRAM    |Datagram I/O services for Internet connectionless sockets. This combination implies UDP (User Datagram Protocol). This service is unreliable.|
+    | PF_INET6                                    |SOCK_STREAM   |Stream I/O services for Internet IPv6 connected sockets. Implies the TCP/IP protocol, reliable, and sequenced.|
+    | PF_INET6                                    |SOCK_SEQPACKET|Stream I/O services for Internet IPv6 connected sockets. Implies the use of the TCP/IP protocol. This service is reliable, message boundaries are preserved, and sequence of data is preserved.|
+    | PF_INET6                                    |SOCK_DGRAM    |Datagram I/O services for Internet IPv6 connectionless sockets. This combination implies UDP (User Datagram Protocol). This service is unreliable.|
+    
