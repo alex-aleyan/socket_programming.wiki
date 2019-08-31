@@ -11,9 +11,9 @@
 1. They are **"nameless" sockets**
 
 ### Anonymous Calls:
-    1. In practice, the **local socket** establishing the connection d.n. have to have an **address**.
-    1. To contact the **remote socket**, the **local socket** must know the **address** of the **remote socket**.
-    1. Thus __the established connection has an **addressless local socket** talking to a **remote socket** with an **address**__.
+1. In practice, the **local socket** establishing the connection d.n. have to have an **address**.
+1. To contact the **remote socket**, the **local socket** must know the **address** of the **remote socket**.
+1. Thus __the established connection has an **addressless local socket** talking to a **remote socket** with an **address**__.
 ### Generating Addresses
 1. When you don't care what the **local address** is, but your program needs to communicate to a service(like RDBMS database server).
 1. The **local address** is only required for the duration of the communication. 
