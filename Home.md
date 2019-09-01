@@ -1,3 +1,5 @@
+###  Transmit Byte Order:
+
 | Layer:            |  Field                                                            |           |
 | ----------------- | ----------------------------------------------------------------- | --------- |
 | Link Layer        | **Destination MAC<47:40>                                       ** |  byte 0   |
@@ -59,6 +61,8 @@
 | Application Layer | **Packet Number<7:0>                                           ** |  byte 54  |
 | Application Layer | **Total Packets<15:8>                                          ** |  byte 55  |
 | Application Layer | **Total Packets<7:0>                                           ** |  byte 56  |
+
+### Example of Little Endian 32-bit Machine:
 
 | Layer:                    | byte 3                   | byte 2                             | byte 1                   | byte 0                     | Regs: |
 | :------------------------ | :----------------------: | :--------------------------------: | :----------------------: | :------------------------: | ----- |
