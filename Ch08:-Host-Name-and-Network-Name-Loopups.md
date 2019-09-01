@@ -2,9 +2,11 @@
 * To resolve a hostname to an IP address, the system must be properly configured.
 * This files are used as intermediates between your application and the services responsible for hostname to ip address resolution:
     
+    ```
     /etc/resolv.conf
     /etc/hosts
     /etc/nsswitch.conf
+    ```
     
 ### ex01 uname(), gethostname() and getdomainname():======
 * ```uname(struct utsname *buf)```
