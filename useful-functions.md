@@ -72,16 +72,19 @@
 
     int fd_dup dup(int fd);
 
+
     struct sockaddr {         /* new type named sockaddr (16 byte header) which is the Link Layer?? */
         sa_family_t sa_family;  /* Address Family (2 bytes) where sa_family_t is unsigned short integer*/
         char sa_data[14];       /* Address data (14 bytes) */
     };
+
 
     #include <sys/un.h>*/
     struct sockaddr_un {
         sa_family_t sun_family;     /* Address Family (2 bytes) where sa_family_t is 16-bit unsigned short integer*/
         char        sun_path[108];  /* Pathname data (108 bytes)*/
     };
+
 
     #include <netinet/in.h>
     struct sockaddr_in #16-bytes
@@ -91,12 +94,14 @@
         struct in_addr sin_addr;   /* Internet address (Big Endian Order): byte7 through byte04 */
         unsigned char sin_zero[8]; /* Pad bytes */
     };
+    
     struct in_addr 
     {
         in_addr_t s_addr; /* Internet address */
     };
-
+    
     typedef uint32_t in_addr_t;
+
 
     #include <netinet/in.h>
     unsigned long htonl(unsigned long hostlong);    // host to network long
@@ -104,10 +109,12 @@
     unsigned long ntohl(unsigned long netlong);     // network to host long
     unsigned short ntohs(unsigned short netshort);  // network to host short
 
+
     #include <sys/socket.h>
     #include <netinet/in.h>
     #include <arpa/inet.h>
     unsigned long inet_addr(const char *string);				// converts stringed IP to a usable socket address (Big Endian order)
+
 
     #include <sys/socket.h>
     #include <netinet/in.h>
