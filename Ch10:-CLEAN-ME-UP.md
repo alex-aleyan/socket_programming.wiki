@@ -1,19 +1,23 @@
-====Socket Options:====
+### Socket Options:
   - ''getsockopt()'': retrieves socket option values.
   - ''setsockopt(2)'': configures socket option values.
 
-====Getting Socket Options:====
+### Getting Socket Options:
   - a subroutine library function often needs to determine the current socket options set for a socket since the subroutine function has no prior knowledge of what was done with the socket (since the socket was passed to it as an argument).
   - The application might also need to know things such as the optimal buffer size to use, which is determined by the system defaults.
-  - Use ''getsockopt()'' to inspect socket options set:<code>
-#include <sys/types.h>
-#include <sys/socket.h>
-
-int getsockopt( int s, 
-                int level, 
-                int optname, 
-                void *optval, 
-                socklen_t *optlen); </code>
+  - Use ''getsockopt()'' to inspect socket options set:
+      
+      ```
+      #include <sys/types.h>
+      #include <sys/socket.h>
+      
+      int getsockopt( int s, 
+                      int level, 
+                      int optname, 
+                      void *optval, 
+                      socklen_t *optlen);
+      ```
+      
   - ''int s'': the socket s from which to inspect the option.
   - ''int level'' the protocol level at which the option is to be inspected.
     - ''SOL_SOCKET'' used to access socket level options (this chapter).
