@@ -1,6 +1,6 @@
 This wiki is my cheatsheet for "Linux Socket Programming by Example" by Warren W. Gay. This wiki is meant to be used as a reference only and not a stand alone study reference. To actually learn the subject, purchase the book and work thru it.
 
-["Linux Socket Programming by Example" by Warren W. Gay](https://smile.amazon.com/Linux-Socket-Programming-Example-Warren/dp/0789722410/ref=sr_1_3?keywords=socket+programming+by+example&qid=1567607188&s=gateway&sr=8-3)
+:blue_book: ["Linux Socket Programming by Example" by Warren W. Gay](https://smile.amazon.com/Linux-Socket-Programming-Example-Warren/dp/0789722410/ref=sr_1_3?keywords=socket+programming+by+example&qid=1567607188&s=gateway&sr=8-3) :blue_book:
 
 ###  Transmit Byte Order:
 
