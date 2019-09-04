@@ -17,13 +17,13 @@
     1. Host number (least significant bits; least significant bits when in Big Endian for 192.128.40.20/24 it's .20 ): identifies one host (your PC, for example) out of several on that particular network.
 1. IP Numbers are broken into next Internet Address Classes:
     
-    |  Class  |  Lowest   |  Highest        |  Network Bits    |  Host Bits       |
-    | ------- | --------- | --------------- | ---------------- | ---------------- |
-    | A       | 0.0.0.0   | 127.255.255.255 | 08 (NN.HH.HH.HH) | 24 (NN.HH.HH.HH) |
-    | B       | 128.0.0.0 | 191.255.255.255 | 16 (NN.NN.HH.HH) | 16 (NN.NN.HH.HH) |
-    | C       | 192.0.0.0 | 223.255.255.255 | 24 (NN.NN.NN.HH) | 08 (NN.NN.NN.HH) |
-    | D       | 224.0.0.0 | 239.255.255.255 | N/A              | N/A              |
-    | E       | 240.0.0.0 | 247.255.255.255 | N/A              | 8                |
+    |  Class        |  Lowest   |  Highest        |  Network Bits    |  Host Bits       |
+    | ------------- | --------- | --------------- | ---------------- | ---------------- |
+    | A             | 0.0.0.0   | 127.255.255.255 | 08 (NN.HH.HH.HH) | 24 (NN.HH.HH.HH) |
+    | B             | 128.0.0.0 | 191.255.255.255 | 16 (NN.NN.HH.HH) | 16 (NN.NN.HH.HH) |
+    | C             | 192.0.0.0 | 223.255.255.255 | 24 (NN.NN.NN.HH) | 08 (NN.NN.NN.HH) |
+    | D (multicast) | 224.0.0.0 | 239.255.255.255 | N/A              | N/A              |
+    | E             | 240.0.0.0 | 247.255.255.255 | N/A              | 8                |
     
 1. Class:
     1. Class **A,B**, and **C** define specific IP Addresses of hosts.
