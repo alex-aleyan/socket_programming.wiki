@@ -39,13 +39,15 @@ This wiki is my cheatsheet for "Linux Socket Programming by Example" by Warren W
 | Network Layer     | Destination IP<23:16>                                             |  byte 29  |
 | Network Layer     | Destination IP<15:8>                                              |  byte 30  |
 | Network Layer     | Destination IP<7:0>                                               |  byte 31  |
-| Transport Layer   | Source IP<15:8>                                                   |  byte 32  |
-| Transport Layer   | Source IP<7:0>                                                    |  byte 33  |
-| Transport Layer   | Destination IP<31:24>                                             |  byte 34  |
-| Transport Layer   | Destination IP<23:16>                                             |  byte 35  |
-| Transport Layer   | Destination IP<15:8>                                              |  byte 36  |
-| Transport Layer   | Destination IP<7:0>                                               |  byte 37  |
-| Application Layer | Application Layer Data                                            |  byte 38  |
+| Transport Layer   | Source Port<15:8>                                                 |  byte 32  |
+| Transport Layer   | Source Port<7:0>                                                  |  byte 33  |
+| Transport Layer   | Destination Port<15:8>                                            |  byte 34  |
+| Transport Layer   | Destination Port<7:0>                                             |  byte 35  |
+| Transport Layer   | Length<15:8>                                                      |  byte 36  |
+| Transport Layer   | Length<7:0>                                                       |  byte 37  |
+| Transport Layer   | Checksum<15:8>                                                    |  byte 38  |
+| Transport Layer   | Checksum<7:0>                                                     |  byte 39  |
+| Application Layer | Application Layer Data                                            |  byte 40  |
 | .                 | .                                                                 |  .        |
 | .                 | .                                                                 |  .        |
 | .                 | .                                                                 |  .        |
